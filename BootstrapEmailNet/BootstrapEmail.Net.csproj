@@ -243,7 +243,7 @@
   <ItemGroup>
     <PackageReference Include="AngleSharp" Version="1.11.3" />
     <PackageReference Include="DartSassHost" Version="2.0.15" />
-    <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
+    <PackageReference Include="HtmlAgilityPack" Version="1.13.2" />
     <PackageReference Include="JavaScriptEngineSwitcher.Jint" Version="3.35.4" />
     <PackageReference Include="PreMailer.Net" Version="2.7.4" />
     <PackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364">
@@ -253,7 +253,7 @@
   </ItemGroup>		
 
   <ItemGroup>
-    <PackageReference Include="ExCSS" Version="4.3.2" />
+    <PackageReference Include="ExCSS" Version="4.3.3" />
   </ItemGroup>
 
 	<PropertyGroup>
